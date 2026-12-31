@@ -12,8 +12,8 @@ seo:
 
 ## Who am I?
 
-**Greetings!** I am Ahmed Ehab Abdul-Aziz. I am a Senior Full-Stack Engineer with
-8+ YoE mostly in the Spring stack and a Software Engineering enthusiast. I have worked in both startups and enterprises
+**Greetings!** I am Ahmed Ehab Abdul-Aziz. I am a Lead Software Engineer with
+10 years of experience, mostly in Go, the Spring stack and distributed systems. I have worked in both startups and enterprises
 and I value companies that can embrace the startup spirit but
 enforces quality enterprise guidelines.
 
@@ -23,11 +23,11 @@ get contacted about anything tech-related collaborations.
 
 ## How to contact me?
 
-Phone Number: [+201114734723](tel:+201114734723) | Email: [ahmed.ehab5010@gmail.com](mailto:ahmed.ehab5010@gmail.com) | LinkedIn: [linkedin.com/in/ahmed-abdul-aziz/](https://www.linkedin.com/in/ahmed-abdul-aziz/) | Github: [github.com/ahmed-e-abdulaziz](https://github.com/ahmed-e-abdulaziz)
+Phone Number: [+201114734723](tel:+201114734723) | Email: [ahmed.ehab5010@gmail.com](mailto:ahmed.ehab5010@gmail.com) | LinkedIn: [linkedin.com/in/ahmed-ehab-swe/](https://www.linkedin.com/in/ahmed-ehab-swe/) | Github: [github.com/ahmed-e-abdulaziz](https://github.com/ahmed-e-abdulaziz)
 
 ## Skills and Expertise
 
-**Experienced in:** Java (SE/EE), Hibernate/JPA,
+**Experienced in:** Go, gRPC, Kafka, Kotlin, Terraform, Java (SE/EE), Hibernate/JPA,
 Kubernetes, Helm, Spring Core, Spring MVC, Spring Webflux (Reactor),
 Spring Boot, Spring Data, Spring Cloud, Spring Security, Docker,
 Redis, Jenkins, Kubernetes, Apache HTTPD, Linux, JSF/PrimeFaces,
@@ -50,17 +50,26 @@ Honors Degree. Major: Computer Science, Minor: Information Systems.
 
 ## Experience
 
-\*\*
+**Lead Software Engineer at Hunter Douglas (2025 - Present):**
+I work remotely on the Brite platform team. Brite covers dealer
+management, sales and installation services for a window coverings
+company with 20,000+ employees. The stack is mainly Go, gRPC, Kafka,
+Kubernetes, PostgreSQL and Azure.
+
+**Senior Software Engineer at Upwork (2023 - 2025):**
+I worked on the Integration Platform team, building the layer between
+Upwork and enterprise software such as Workday, Greenhouse and SAP
+Ariba. The stack was mainly Go, Java, Spring and Kafka.
 
 **Senior Software Engineer at Autonomic (A Ford Company) | Andela
-(June 2021 - Present):**
+(June 2021 - January 2023):**
 I was hired as a remote full-time software engineer at Autonomic
 through Andela, where I worked in a distributed US-based team that
 spans 5 countries in 3 different continents to develop the
 observability stack to give the whole company useful insights into
 different services.
 
-**Senior Full-Stack Engineer at Segmatek (Nov 2019 - Present):**
+**Senior Full-Stack Engineer at Segmatek (Nov 2019 - June 2021):**
 My responsibilities included architecting, developing, unit testing,
 deployment of both frontend and backend services, communicating with
 the customer, leading a team of junior developers and conducting
