@@ -11,10 +11,10 @@ tags:
 seo:
   image:
     src: '/cursor-extensions-hero.webp'
-    alt: Repeating Black windows withing gray borders
+    alt: Repeating black windows within gray borders
 ---
 
-![Repeating Black windows withing gray borders](/cursor-extensions-hero.webp)
+![Repeating black windows within gray borders](/cursor-extensions-hero.webp)
 
 While working with Cursor, I discovered a serious limitation to what Cursor can do.
 
