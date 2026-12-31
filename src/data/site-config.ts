@@ -73,7 +73,7 @@ const siteConfig: SiteConfig = {
     ],
     hero: {
         title: 'A blog about software development, software architecture and new technologies.',
-        text: 'I am Ahmed Ehab Abdul-Aziz. I am a Senior Full-Stack Engineer with 8+ YoE mostly in the Spring stack and a Software Engineering enthusiast. I have worked in both startups and enterprises and I love exploring new ideas and engaging in conversations around new technologies.',
+        text: 'I am Ahmed Ehab Abdul-Aziz. I am a Lead Software Engineer with 10 years of experience, mostly in Go, the Spring stack and distributed systems. I have worked in both startups and enterprises and I love exploring new ideas and engaging in conversations around new technologies.',
         image: {
             src: '/home-hero.webp',
             alt: 'Five coffee beans lined on a dark green background'
