@@ -16,7 +16,7 @@ seo:
 ## Are you RESTful?
 
 So, right now, everyone and their mother is creating REST APIs. However, are all REST APIs created as equals?
-As I said in my [rest fundamentals article](https://ahmedehab.com/rest-fundamentals), **Roy Fielding**, the creator of REST, [is _getting frustrated by the number of people calling any HTTP-based interface a REST API_](https://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven).
+As I said in my [rest fundamentals article](/blog/rest-fundamentals/), **Roy Fielding**, the creator of REST, [is _getting frustrated by the number of people calling any HTTP-based interface a REST API_](https://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven).
 Even so, a black-or-white scale for whether an API is RESTful can be misleading. Thus, **Leonard Richardson** designed a way to define how much an API conforms to the RESTful standards, creating the Richardson Maturity Model or RMM.
 
 ## RMM
@@ -25,7 +25,7 @@ RMM aims to describe a specific grade for how much an API conforms to the RESTfu
 
 The great thing is that it doesn't shun away any API that is not fully RESTful. It has some specific measurements that will allow engineers to quickly assess how scalable their endpoints are according to the RESTful standards and what can be improved to reach a higher level.
 
-![RMM Hierarchy](/RMM.webp)
+![RMM Hierarchy](/rmm.webp)
 
 ## Level 0 (Swamp of POX)
 
@@ -90,7 +90,7 @@ When we get the users from the `/users` endpoint with the `GET` HTTP verb, the r
 As you can see, we don't need the update, delete, report, or tax-report actions to be hard coded in our code.
 When we get the users array, we will get the API to do the various actions with the endpoint per user through the response as in the example.
 
-I want to go over HATEOAS sparingly, as it deserves its article. You can find more about it in [my article here](https://ahmedehab.com/hateoas). Lastly, everyone considers this level RESTful, including **Roy Fielding**, [who regards it as a prerequisite to having a RESTful API](https://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven).
+I want to go over HATEOAS sparingly, as it deserves its article. You can find more about it in [my article here](/blog/hateoas/). Lastly, everyone considers this level RESTful, including **Roy Fielding**, [who regards it as a prerequisite to having a RESTful API](https://roy.gbiv.com/untangled/2008/rest-apis-must-be-hypertext-driven).
 
 ## Which level should I develop for?
 
